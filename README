@@ -1,0 +1,32 @@
+## 👥 User Stories & Acceptance Criteria
+
+We have defined the user journey and requirements for the **PureCode** platform to ensure a seamless experience.
+
+### 🌐 Website User Stories
+| Screen | Goal | User Story | Acceptance Criteria (Then...) |
+|:---:|:---|:---|:---|
+| **Home** | Provide an overview of the website's purpose & navigation. | As a customer, I want to see the company logo, a fixed navigation menu, and a brief about PureCode. | • Home page is the default landing.<br>• Loads quickly with appealing design.<br>• Menu is fixed and intuitive. |
+| **Our Services** | Show diverse service options and selection process. | As a customer, I want to see service boxes with icons that are interactive and selectable. | • Each box is selectable.<br>• Visually distinguishable when selected.<br>• Directs to detailed information. |
+| **Pricing** | Help customers make informed decisions. | As a customer, I want to fill in my data, project description, and see clear pricing packages. | • Packages are selectable.<br>• Includes a form for project details.<br>• Submit button is functional. |
+| **Our Work** | Provide an overview of the portfolio. | As a customer, I want to explore the company’s capabilities and see previous projects. | • All previous work is visible.<br>• Summary is concise and easy to understand. |
+| **Contact Us** | Provide communication methods. | As a customer, I want to use a contact form or see FAQs to communicate with owners. | • Contact form has validation.<br>• Confirmation message upon submission.<br>• FAQ section is accessible. |
+
+---
+
+### 📱 Mobile Application User Stories
+| Screen | Key Features & Requirements | Acceptance Criteria |
+|:---:|:---|:---|
+| **Home** | Brief about company, fixed top menu with logo. | Customer can access all main areas effortlessly. |
+| **Services** | List of programming languages, illustrative icons, bottom navigation (Home, Order, Settings). | Menu bar at the bottom is selectable and responsive. |
+| **Pricing** | Three packages: Website, App, or both. | Ability to select packages and view comprehensive features. |
+| **Contact** | Contact form (Name, Email, Subject, Message) and FAQ. | Form validates email and required fields. |
+## 🎨 Design Process
+
+### 1️⃣ Low-Fidelity (Sketching)
+Initial wireframes focusing on the app's structure and user flow.
+
+### 2️⃣ Mid-Fidelity (Wireframes)
+Detailed layouts without colors to test the usability and navigation.
+
+### 3️⃣ High-Fidelity (Final UI)
+The final polished design with brand colors (Sports Space identity) and interactive elements.
